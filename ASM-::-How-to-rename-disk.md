@@ -1,5 +1,4 @@
-
-`select * from v$asm_disk order by group_number, disk_number;
+`select * from v$asm_disk order by group_number, disk_number;`
 
 SELECT
     name,
@@ -24,4 +23,4 @@ alter diskgroup FRA mount restricted;
 alter diskgroup FRA rename disk 'DATA1' to 'FRA1';
 alter diskgroup FRA rename disk 'DATA3' to 'FRA2';
 alter diskgroup FRA dismount;
-alter diskgroup FRA mount;`
+alter diskgroup FRA mount;
