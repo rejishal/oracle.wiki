@@ -1,4 +1,4 @@
-# Verify the current names of the disk
+### # Verify the current names of the disk
 
 `SELECT`
     `name,`
@@ -15,8 +15,8 @@
             `name = '<DISK GROUP>'`
     `);`
      
-# Shutdown the database
-# Rename the disks using the below steps as sysasm
+### # Shutdown the database
+### # Rename the disks using the below steps as sysasm
 
 `alter diskgroup FRA dismount;`
 `alter diskgroup FRA mount restricted;`
@@ -25,4 +25,4 @@
 `alter diskgroup FRA dismount;`
 `alter diskgroup FRA mount;`
 
-#Start the database
+### #Start the database
